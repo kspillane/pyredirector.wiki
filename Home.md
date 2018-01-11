@@ -38,7 +38,7 @@ Access ```http://server-ip:5000/admin``` to access the web interface to change s
 Use [the issue tracker](https://github.com/kspillane/pyredirector/issues) to report issues, bugs, ideas, feature requests, and general support questions that you can't find the answer to in the [wiki](https://github.com/kspillane/pyredirector/wiki).
 
 ## Usage
-See the wiki for information how to use the features of the admin site.  
+See the [wiki](https://github.com/kspillane/pyredirector/wiki) for information how to use the features of the admin site.  
 
 You can also directly edit ```redirect.ini``` to add redirects and make settings changes. It is generated on first run and it pretty self-explanatory.
 
